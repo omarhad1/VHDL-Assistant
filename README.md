@@ -11,9 +11,9 @@
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-![Stars](https://img.shields.io/github/stars/omarhad1/VHDL-Assistant?style=flat-square)
-![Forks](https://img.shields.io/github/forks/omarhad1/VHDL-Assistant?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/omarhad1/VHDL-Assistant?style=flat-square)
+![Stars](https://img.shields.io/github/stars/omarhad1/VHDL-Assistant?style=flat-square&v=2)
+![Forks](https://img.shields.io/github/forks/omarhad1/VHDL-Assistant?style=flat-square&v=2)
+![Last commit](https://img.shields.io/github/last-commit/omarhad1/VHDL-Assistant?style=flat-square&v=2)
 
 <table>
   <tr>
