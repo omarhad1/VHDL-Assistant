@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VHDL Assistant</title><link rel="stylesheet" href="frontend/style.css">
+<script defer src="frontend/app.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><img src="assets/Logo.jpg" alt="" width="44" height="44"><div><strong>VHDL Assistant</strong><small>By : Omar Had</small></div></div>
+  <div class="nav-title">WORKSPACE</div>
+  <nav id="navigation">
+    <button data-page="editor"><img src="assets/svg/nav_code.svg" alt="">Code editor</button>
+    <button data-page="library"><img src="assets/svg/nav_cpu_inactive.svg" alt="">Hardware library</button>
+    <button data-page="testbench"><img src="assets/svg/nav_flask.svg" alt="">Testbench</button>
+  </nav>
+  <hr><div class="nav-title resources">RESOURCES</div>
+  <nav>
+    <button data-page="docs">
+        <img src="assets/svg/nav_book.svg" alt="">
+        Documentation
+    </button>
+</nav>
+
+<div class="side-bottom">
+    <hr>
+    <nav>
+        <button id="github">
+            <img src="assets/svg/nav_terminal.svg" alt="">
+            GitHub repository
+        </button>
+    </nav>
+</div></aside>
+<div class="workspace">
+  <header class="topbar"><button id="theme-toggle" type="button">
+    ☀ Light mode
+</button><div class="top-right"><span>VHDL / IEEE 1076</span><div class="zoom"><button id="zoom-out" title="Zoom out">−</button><button id="zoom-reset" title="Reset zoom">100%</button><button id="zoom-in" title="Zoom in">+</button></div></div></header>
+  <main id="content" aria-live="off"></main>
+</div>
+<div id="toast" role="status" hidden></div>
+</body></html>

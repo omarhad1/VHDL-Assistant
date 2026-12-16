@@ -1,0 +1,217 @@
+{
+  "Counter": {
+    "svg": "svg/counter.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Clock Enable": {
+    "svg": "svg/clock_enable.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Clock Divider": {
+    "svg": "svg/clock_divider.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "PWM": {
+    "svg": "svg/pwm.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Watchdog Timer": {
+    "svg": "svg/watchdog_timer.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Debouncer": {
+    "svg": "svg/debouncer.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Multiplexer": {
+    "svg": "svg/multiplexer.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Demultiplexer": {
+    "svg": "svg/demultiplexer.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Decoder": {
+    "svg": "svg/decoder.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Encoder": {
+    "svg": "svg/encoder.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Priority Encoder": {
+    "svg": "svg/priority_encoder.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Edge Detector": {
+    "svg": "svg/edge_detector.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Adder": {
+    "svg": "svg/adder.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Half Adder": {
+    "svg": "svg/half_adder.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Multiplier": {
+    "svg": "svg/multiplier.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "ALU": {
+    "svg": "svg/alu.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Binary to BCD": {
+    "svg": "svg/binary_to_bcd.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "BCD to 7 Segment": {
+    "svg": "svg/bcd_to_7_segment.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Register": {
+    "svg": "svg/register.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Shift Register": {
+    "svg": "svg/shift_register.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "FIFO": {
+    "svg": "svg/fifo.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "RAM": {
+    "svg": "svg/ram.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "ROM": {
+    "svg": "svg/rom.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "LFSR": {
+    "svg": "svg/lfsr.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "UART TX": {
+    "svg": "svg/uart_tx.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "UART RX": {
+    "svg": "svg/uart_rx.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "SPI Master": {
+    "svg": "svg/spi_master.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "I2C Master": {
+    "svg": "svg/i2c_master.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Synchronizer": {
+    "svg": "svg/synchronizer.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "Quadrature Decoder": {
+    "svg": "svg/quadrature_decoder.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "FIR Filter": {
+    "svg": "svg/fir_filter.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "PI Controller": {
+    "svg": "svg/pi_controller.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "nav_code": {
+    "svg": "svg/nav_code.svg",
+    "native_size": 20,
+    "source": "Figma vector export"
+  },
+  "nav_cpu": {
+    "svg": "svg/nav_cpu.svg",
+    "native_size": 20,
+    "source": "Figma vector export"
+  },
+  "nav_flask": {
+    "svg": "svg/nav_flask.svg",
+    "native_size": 20,
+    "source": "Figma vector export"
+  },
+  "nav_book": {
+    "svg": "svg/nav_book.svg",
+    "native_size": 20,
+    "source": "Figma vector export"
+  },
+  "nav_terminal": {
+    "svg": "svg/nav_terminal.svg",
+    "native_size": 20,
+    "source": "Figma vector export"
+  },
+  "nav_file": {
+    "svg": "svg/nav_file.svg",
+    "native_size": 18,
+    "source": "Figma vector export"
+  },
+  "nav_search": {
+    "svg": "svg/nav_search.svg",
+    "native_size": 19,
+    "source": "Figma vector export"
+  },
+  "nav_left": {
+    "svg": "svg/nav_left.svg",
+    "native_size": 18,
+    "source": "Figma vector export"
+  },
+  "nav_chevron": {
+    "svg": "svg/nav_chevron.svg",
+    "native_size": 14,
+    "source": "Figma vector export"
+  },
+  "nav_arrow": {
+    "svg": "svg/nav_arrow.svg",
+    "native_size": 20,
+    "source": "Figma vector export"
+  },
+  "empty_code": {
+    "svg": "svg/empty_code.svg",
+    "native_size": 20,
+    "source": "Figma vector export"
+  }
+}
