@@ -1,61 +1,40 @@
+<div align="center">
+  <img src="./Github_assets/GitHub_README_banner.png" alt="VHDL Assistant" width="100%">
+</div>
 
 <div align="center">
 
-  <img src="Github_assets/GitHub_README_banner.png" alt="VHDL Assistant" width="100%">
+**An open-source VHDL development toolkit designed for students learning digital design and FPGA programming.**
 
-  <br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-7053D9?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-  **An open-source VHDL development toolkit designed for students learning digital design and FPGA programming.**
+![Stars](https://img.shields.io/github/stars/omarhad1/VHDL-Assistant?style=flat-square)
+![Forks](https://img.shields.io/github/forks/omarhad1/VHDL-Assistant?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/omarhad1/VHDL-Assistant?style=flat-square)
 
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![VHDL](https://img.shields.io/badge/VHDL-7053D9?style=flat-square)
-  ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
-  ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-
-  ![Stars](https://img.shields.io/github/stars/omarhad1/VHDL-Assistant?style=flat-square)
-  ![Forks](https://img.shields.io/github/forks/omarhad1/VHDL-Assistant?style=flat-square)
-  ![Last commit](https://img.shields.io/github/last-commit/omarhad1/VHDL-Assistant?style=flat-square)
-
-  <table>
-    <tr>
-      <td align="center">
-        <h2>32</h2>
-        Hardware generators
-      </td>
-      <td align="center">
-        <h2>2</h2>
-        Interface themes
-      </td>
-      <td align="center">
-        <h2>100%</h2>
-        Open source
-      </td>
-      <td align="center">
-        <h2>Offline</h2>
-        Local application
-      </td>
-    </tr>
-  </table>
+<table>
+  <tr>
+    <td align="center"><h2>32</h2>Hardware generators</td>
+    <td align="center"><h2>2</h2>Interface themes</td>
+    <td align="center"><h2>100%</h2>Open source</td>
+    <td align="center"><h2>Offline</h2>Local application</td>
+  </tr>
+</table>
 
 </div>
 
 ## About
 
-VHDL Assistant is an open-source desktop application primarily
-designed for students learning VHDL, digital electronics and
-FPGA development.
+VHDL Assistant is an open-source desktop application primarily designed for students learning VHDL, digital electronics and FPGA development.
 
-The project aims to simplify repetitive coding tasks and help
-students focus on understanding digital architectures rather
-than spending time writing repetitive VHDL structures.
+The project aims to simplify repetitive coding tasks and help students focus on understanding digital architectures rather than spending time writing repetitive VHDL structures.
 
-It provides automatic code generation, configurable hardware
-components, testbench generation and integrated documentation
-within a single workspace.
+It provides automatic code generation, configurable hardware components, testbench generation and integrated documentation within a single workspace.
 
-Although primarily developed for educational purposes, the
-application can also be useful for educators, FPGA enthusiasts
-and developers.
+Although primarily developed for educational purposes, the application can also be useful for educators, FPGA enthusiasts and developers.
 
 ## Features
 
@@ -72,8 +51,7 @@ and developers.
 
 ### Hardware Library
 
-A collection of 32 configurable hardware generators covering
-the fundamental concepts of digital design.
+A collection of 32 configurable hardware generators covering the fundamental concepts of digital design.
 
 | Category | Hardware components |
 |---|---|
@@ -109,23 +87,17 @@ Each hardware generator provides:
 
 ## Educational Purpose
 
-VHDL Assistant was developed to make digital design and FPGA
-development more accessible to students.
+VHDL Assistant was developed to make digital design and FPGA development more accessible to students.
 
-The application is intended to complement traditional learning
-by helping students:
+The application is intended to complement traditional learning by helping students:
 
 - Understand VHDL entity instantiation.
 - Explore common digital hardware architectures.
 - Learn how configurable hardware components are implemented.
 - Understand the structure of VHDL testbenches.
-- Reduce repetitive coding tasks during laboratory sessions
-  and academic projects.
+- Reduce repetitive coding tasks during laboratory sessions and academic projects.
 
-The generated code is intended as a learning and development
-aid. Users are encouraged to read, understand, simulate and
-verify the generated architectures before using them in
-real hardware designs.
+The generated code is intended as a learning and development aid. Users are encouraged to read, understand, simulate and verify the generated architectures before using them in real hardware designs.
 
 ## Installation
 
@@ -155,8 +127,7 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
-The application runs locally and does not require an internet
-connection after installation.
+The application runs locally and does not require an internet connection after installation.
 
 ## Technologies
 
@@ -205,16 +176,14 @@ VHDL-Assistant/
 - [ ] Interactive educational examples
 - [ ] Integrated simulation tools
 - [ ] Standalone Windows executable
-- [ ] AI integration for VHDL code generation, debugging and explanations
 - [ ] Linux support
+- [ ] AI integration for VHDL code generation, debugging and explanations
 
 ## Contributing
 
 Contributions are welcome.
 
-Whether you are a student, educator or developer, you can
-contribute by reporting bugs, suggesting features, improving
-documentation or adding new hardware generators.
+Whether you are a student, educator or developer, you can contribute by reporting bugs, suggesting features, improving documentation or adding new hardware generators.
 
 Feel free to open an issue or submit a pull request.
 
@@ -226,22 +195,14 @@ This project is released under the [MIT License](LICENSE).
 
 Developed by **Omar Hadadi**.
 
-A personal open-source project combining digital electronics,
-FPGA development and software engineering.
+A personal open-source project combining digital electronics, FPGA development and software engineering.
 
 ---
 
 <div align="center">
-
   <strong>Learn. Design. Build.</strong>
-
   <br>
-
   Made for students and the FPGA community.
-
   <br><br>
-
-  If you find this project useful, consider giving it a star
-  on GitHub.
-
+  If you find this project useful, consider giving it a star on GitHub.
 </div>
